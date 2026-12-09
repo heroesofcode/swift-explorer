@@ -14,7 +14,7 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(url: "https://github.com/firebase/firebase-ios-sdk", exact: "13.2.0")
+        .package(url: "https://github.com/firebase/firebase-ios-sdk", exact: "13.3.0")
     ],
     targets: [
         .target(
